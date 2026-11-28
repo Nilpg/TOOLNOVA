@@ -1,0 +1,16 @@
+# TOOLNOVA robots.txt
+User-agent: *
+Allow: /
+
+# Disallow private/admin paths
+Disallow: /api/
+Disallow: /_next/
+Disallow: /node_modules/
+Disallow: /tests/
+Disallow: /*.json$
+
+# Sitemap
+Sitemap: https://toolnova.pages.dev/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 10
